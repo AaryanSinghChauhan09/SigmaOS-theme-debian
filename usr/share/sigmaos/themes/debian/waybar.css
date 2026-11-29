@@ -1,23 +1,31 @@
-/* Debian SigmaOS Waybar theme – Debian Blue palette */
+/* Debian SigmaOS Waybar theme – neutral grey palette */
 window#waybar {
-    background: rgba(31, 35, 81, 0.8);
+    background: rgba(42, 42, 42, 0.8);
     color: #d0d0d0;
 }
 module.text.text {
     color: #d0d0d0;
 }
 module.text.background {
-    background: rgba(31, 35, 81, 0.8);
+    background: rgba(42, 42, 42, 0.8);
 }
+
+/* Clock format */
 #clock {
-    color: #78c7ff;
+    color: #88c0d0;
 }
+
+/* Battery */
 #battery {
-    color: #a6e3a1;
+    color: #b5bd68;
 }
+
+/* Network */
 #network {
-    color: #78c7ff;
+    color: #5bc4af;
 }
+
+/* Audio */
 #audio {
-    color: #ffb454;
+    color: #c4a74a;
 }
