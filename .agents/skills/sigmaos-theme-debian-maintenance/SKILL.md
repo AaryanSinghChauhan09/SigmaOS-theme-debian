@@ -1,6 +1,6 @@
 ---
 name: sigmaos-theme-debian-maintenance
-description: Maintain SigmaOS-theme-debian (sigmaos): SigmaOS visual theme for debian-based systems
+description: "Maintain SigmaOS-theme-debian (sigmaos): SigmaOS visual theme for debian-based systems"
 ---
 
 # SigmaOS-theme-debian Maintenance & Parity Skill
