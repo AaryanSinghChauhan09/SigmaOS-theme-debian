@@ -60,3 +60,9 @@ Architectural and reliability patterns inspired by mature open-source components
 1. Achieve full Wayland protocol / XDG Desktop Portal compliance with non-blocking IPC and hot-reloadable configuration (Hyprland/Waybar pattern).
 2. Ensure complete keyboard-first navigation, high-contrast themes, and AT-SPI2 screen-reader coverage.
 3. Add headless Wayland/PipeWire integration tests for window/audio routing and latency bounds.
+
+## Debian-Edition Readiness
+
+- [ ] Theme must render correctly on the Debian track's default session
+      (Xfce via `task-xfce-desktop` in the live image) as well as the Arch
+      session; verify in the QEMU live-boot smoke test.
