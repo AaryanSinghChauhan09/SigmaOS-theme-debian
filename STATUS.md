@@ -66,3 +66,16 @@ Architectural and reliability patterns inspired by mature open-source components
 - [ ] Theme must render correctly on the Debian track's default session
       (Xfce via `task-xfce-desktop` in the live image) as well as the Arch
       session; verify in the QEMU live-boot smoke test.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Stable`
+- **Next milestone:** Integration with system profile
+- **Test evidence:** Component builds and functions correctly
+- Declared next milestone: Integration with system profile
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
