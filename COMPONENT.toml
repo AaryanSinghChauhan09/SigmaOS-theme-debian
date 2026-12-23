@@ -3,7 +3,7 @@
 # ---
 
 [component]
-name = "sigmaos-theme-debian"
+name = "SigmaOS-theme-debian"
 kind = "theme"
 version = "1.0.0"
 format = "source"
